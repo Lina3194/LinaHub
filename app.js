@@ -145,6 +145,7 @@ function render(){
     plant:PlantProfilePage,
     settings:SettingsPage,
     health:HealthPage,
+    pacing:window.LinaPacingPage,
     hobbies:HobbiesPage,
     books:BooksPage,
     gaming:()=>SimplePage("Gaming","🎮","Your games and progress","gaming"),
@@ -212,6 +213,7 @@ function render(){
   if(route==="hobbies") bindHobbies();
   if(route==="books") bindBooks();
   if(route==="health") bindHealth();
+  if(route==="pacing") window.bindLinaPacing();
   if(route==="settings") bindSimple();
   if(route==="period") bindPeriod();
   if(route==="budget") bindBudget();

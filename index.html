@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="./styles/exact-fixes-1732.css?v=1793">
   <link rel="stylesheet" href="./styles/medication-1733.css?v=1793">
 <script>
-(function(){const BUILD="17.9.5-no-banners9";window.LINAHUB_BUILD=BUILD;const KEY="linahub-clean-build";if(localStorage.getItem(KEY)!==BUILD){localStorage.setItem(KEY,BUILD);const cleanup=[];if("serviceWorker" in navigator)cleanup.push(navigator.serviceWorker.getRegistrations().then(rs=>Promise.all(rs.map(r=>r.unregister()))).catch(()=>{}));if("caches" in window)cleanup.push(caches.keys().then(keys=>Promise.all(keys.map(k=>caches.delete(k)))).catch(()=>{}));Promise.all(cleanup).finally(()=>{if(!sessionStorage.getItem("linahub-reloaded-"+BUILD)){sessionStorage.setItem("linahub-reloaded-"+BUILD,"1");const url=new URL(location.href);url.searchParams.set("build",BUILD);location.replace(url.toString());}});}})();
+(function(){const BUILD="17.9.5-unified10";window.LINAHUB_BUILD=BUILD;const KEY="linahub-clean-build";if(localStorage.getItem(KEY)!==BUILD){localStorage.setItem(KEY,BUILD);const cleanup=[];if("serviceWorker" in navigator)cleanup.push(navigator.serviceWorker.getRegistrations().then(rs=>Promise.all(rs.map(r=>r.unregister()))).catch(()=>{}));if("caches" in window)cleanup.push(caches.keys().then(keys=>Promise.all(keys.map(k=>caches.delete(k)))).catch(()=>{}));Promise.all(cleanup).finally(()=>{if(!sessionStorage.getItem("linahub-reloaded-"+BUILD)){sessionStorage.setItem("linahub-reloaded-"+BUILD,"1");const url=new URL(location.href);url.searchParams.set("build",BUILD);location.replace(url.toString());}});}})();
 </script>
 <style id="lina-cohesive">
 @media(min-width:900px){
@@ -65,7 +65,7 @@ html body #app .module-banner{display:none!important;margin:0!important;padding:
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 <script src="./core/router.js?v=1793"></script>
 <script src="./core/cloud.js?v=1793"></script>
-<script src="./pages/home.js?v=1794"></script>
+<script src="./pages/home.js?v=1800"></script>
 <script src="./pages/today.js?v=1793"></script>
 <script src="./pages/todo.js?v=1793"></script>
 <script src="./pages/shopping.js?v=1793"></script>
@@ -83,7 +83,7 @@ html body #app .module-banner{display:none!important;margin:0!important;padding:
 <script src="./pages/treasures.js?v=1793"></script>
 <script src="./pages/budget.js?v=1793"></script>
 <script src="./pages/history.js?v=1793"></script>
-<script src="./pages/pacing.js?v=8"></script>
+<script src="./pages/pacing.js?v=10"></script>
 <script src="./app.js?v=1794"></script>
 <script src="./ui-1714.js?v=1793"></script>
 </body></html>

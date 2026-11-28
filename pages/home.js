@@ -1,6 +1,6 @@
 function ensureHomeLayout(){
   const defaults=[
-    "journal","plants",
+    "journal","pacing","plants",
     "pets","house","shopping","medication","measurements",
     "period","pokemon","treasures"
   ];
@@ -48,6 +48,7 @@ function ensureHomeLayout(){
 
 const HOME_TILE_INFO={
   journal:["Journal","Every-hour check-ins","📖"],
+  pacing:["Health Hub","Symptoms, energy and activities","💜"],
   today:["Today","Plan, focus and track","🗓️"],
   todo:["To-do","Tasks and reminders","📝"],
   plants:["Plants","Care, water and track","🌱"],

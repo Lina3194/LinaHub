@@ -25,9 +25,9 @@
   <link rel="stylesheet" href="./styles/exact-fixes-1732.css?v=1793">
   <link rel="stylesheet" href="./styles/medication-1733.css?v=1793">
 <script>
-(function(){const BUILD="17.9.5-midnight6";window.LINAHUB_BUILD=BUILD;const KEY="linahub-clean-build";if(localStorage.getItem(KEY)!==BUILD){localStorage.setItem(KEY,BUILD);const cleanup=[];if("serviceWorker" in navigator)cleanup.push(navigator.serviceWorker.getRegistrations().then(rs=>Promise.all(rs.map(r=>r.unregister()))).catch(()=>{}));if("caches" in window)cleanup.push(caches.keys().then(keys=>Promise.all(keys.map(k=>caches.delete(k)))).catch(()=>{}));Promise.all(cleanup).finally(()=>{if(!sessionStorage.getItem("linahub-reloaded-"+BUILD)){sessionStorage.setItem("linahub-reloaded-"+BUILD,"1");const url=new URL(location.href);url.searchParams.set("build",BUILD);location.replace(url.toString());}});}})();
+(function(){const BUILD="17.9.5-wisteria7";window.LINAHUB_BUILD=BUILD;const KEY="linahub-clean-build";if(localStorage.getItem(KEY)!==BUILD){localStorage.setItem(KEY,BUILD);const cleanup=[];if("serviceWorker" in navigator)cleanup.push(navigator.serviceWorker.getRegistrations().then(rs=>Promise.all(rs.map(r=>r.unregister()))).catch(()=>{}));if("caches" in window)cleanup.push(caches.keys().then(keys=>Promise.all(keys.map(k=>caches.delete(k)))).catch(()=>{}));Promise.all(cleanup).finally(()=>{if(!sessionStorage.getItem("linahub-reloaded-"+BUILD)){sessionStorage.setItem("linahub-reloaded-"+BUILD,"1");const url=new URL(location.href);url.searchParams.set("build",BUILD);location.replace(url.toString());}});}})();
 </script>
-<style id="lina-sanctuary">.home-layout .module{border-radius:24px!important;border:1px solid #b39acf55!important;box-shadow:0 5px 18px #42305c15}.home-journey h2{letter-spacing:.02em}.home-journey h2:before{content:'✧ ';color:#b59a63}.module-pacing{background:linear-gradient(145deg,#eee2fa,#e4d4f5)!important;color:#412b60!important}.module-pacing:before{content:'✦';position:absolute;right:18px;top:10px;color:#a88a4e;pointer-events:none}.home-layout .module{transition:box-shadow .18s ease}.home-layout .module:hover{box-shadow:0 7px 20px #72529425}</style><style id="lina-sanctuary-desktop">
+<style id="lina-cohesive">
 @media(min-width:900px){
 body[data-route="home"] #app .shell{max-width:1280px!important;width:94%!important;padding:30px 30px 110px!important}
 body[data-route="home"] .home-layout{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}
@@ -39,44 +39,20 @@ body[data-route="home"] .home-tile-wrap .tile-status{grid-column:2!important;pos
 body[data-route="home"] .home-tile-wrap .tile-subtitle{display:none!important}
 body[data-route="home"] .home-journey>h2{font-size:1.35rem!important;margin:24px 0 16px!important}
 }
-body[data-route="home"] .home-tile-wrap{--tile-bg:#e9ddf5;--tile-ink:#49345d;--tile-edge:#b89bce}
-body[data-route="home"] [data-home-id="journal"]{--tile-bg:#f3dce7;--tile-ink:#683e55;--tile-edge:#c894ac}
-body[data-route="home"] [data-home-id="house"]{--tile-bg:#f2e3cc;--tile-ink:#654b2f;--tile-edge:#c5a675}
-body[data-route="home"] [data-home-id="pets"]{--tile-bg:#d8edf0;--tile-ink:#285962;--tile-edge:#8bbdc4}
-body[data-route="home"] [data-home-id="plants"]{--tile-bg:#dcebd7;--tile-ink:#38563b;--tile-edge:#9bb78b}
-body[data-route="home"] [data-home-id="pokemon"]{--tile-bg:#f7e9bc;--tile-ink:#67501e;--tile-edge:#c9b16b}
-body[data-route="home"] [data-home-id="period"]{--tile-bg:#f3d8df;--tile-ink:#743e50;--tile-edge:#d29ba9}
-body[data-route="home"] [data-home-id="measurements"]{--tile-bg:#e2e4f7;--tile-ink:#414b78;--tile-edge:#a5add8}
-body[data-route="home"] [data-home-id="medication"]{--tile-bg:#dcece5;--tile-ink:#345c50;--tile-edge:#92b8a7}
-body[data-route="home"] [data-home-id="shopping"]{--tile-bg:#f5dfce;--tile-ink:#754b37;--tile-edge:#d1a88d}
-body[data-route="home"] [data-home-id="pacing"]{--tile-bg:#e8d9fa;--tile-ink:#543579;--tile-edge:#b29ad4}
-body[data-route="home"] [data-home-id="treasures"]{--tile-bg:#eadbb8;--tile-ink:#61491f;--tile-edge:#b99a5e}
-html body[data-route="home"] #app .home-layout .home-tile-wrap .module{background:linear-gradient(135deg,var(--tile-bg),color-mix(in srgb,var(--tile-bg) 80%,white))!important;border:1px solid var(--tile-edge)!important;color:var(--tile-ink)!important;box-shadow:0 6px 18px #0c081b20!important;border-radius:22px!important}
-html body[data-route="home"] #app .home-layout .module strong,html body[data-route="home"] #app .home-layout .module .tile-status,html body[data-route="home"] #app .home-layout .module small,html body[data-route="home"] #app .home-layout .module .home-tile-chevron{color:var(--tile-ink)!important}
-html body[data-route="home"] #app .home-layout .module:before{display:none!important}
-html body[data-route="home"] #app .home-layout .module:after{content:'✧'!important;background:none!important;box-shadow:none!important;color:var(--tile-edge)!important;width:auto!important;height:auto!important}
-</style><style id="lina-wisteria">
-body.dark{--ink:#e3d8eb;--muted:#b7a6c6;--card:#292438;--line:#51435f;--purple:#b39acb;color:#e3d8eb!important;background:radial-gradient(ellipse at 12% 8%,#352940 0,transparent 45%),radial-gradient(ellipse at 90% 15%,#392735 0,transparent 45%),radial-gradient(ellipse at 85% 90%,#253444 0,transparent 50%),#171522!important;background-attachment:fixed!important}
-body.dark #app .card,body.dark #app .hero{background:linear-gradient(145deg,#30283d,#252233)!important;color:#e3d8eb!important;border:1px solid #554661!important;box-shadow:0 5px 18px #100d192b!important}
-body.dark #app h1,body.dark #app h2,body.dark #app h3{color:#e3d8eb!important}
-body.dark #app input:not([type=checkbox]):not([type=radio]),body.dark #app textarea,body.dark #app select{background:#211e2e!important;color:#e3d8eb!important;border-color:#62516f!important;color-scheme:dark}
-body.dark #app .primary{background:#69547f!important;color:#f0e7f5!important;border-color:#9278a8!important}
-body.dark #app .mini,body.dark #app .back{background:#393047!important;color:#e3d8eb!important;border-color:#665475!important}
-body.dark .home-tile-wrap{--tile-bg:#352b45!important;--tile-ink:#dfcdec!important;--tile-edge:#665279!important}
-body.dark [data-home-id="journal"],body.dark [data-home-id="period"]{--tile-bg:#412c40!important;--tile-ink:#e4bfd5!important;--tile-edge:#77536b!important}
-body.dark [data-home-id="house"],body.dark [data-home-id="treasures"],body.dark [data-home-id="pokemon"]{--tile-bg:#3d352c!important;--tile-ink:#dfc9a5!important;--tile-edge:#776347!important}
-body.dark [data-home-id="pets"],body.dark [data-home-id="measurements"]{--tile-bg:#293747!important;--tile-ink:#bfd3e7!important;--tile-edge:#4d687e!important}
-body.dark [data-home-id="plants"],body.dark [data-home-id="medication"]{--tile-bg:#2c3c36!important;--tile-ink:#c0d9c5!important;--tile-edge:#506e5d!important}
-body.dark [data-home-id="shopping"]{--tile-bg:#40312f!important;--tile-ink:#e0c2b3!important;--tile-edge:#79584f!important}
-html body.dark[data-route="home"] #app .home-layout .home-tile-wrap .module{background:linear-gradient(135deg,var(--tile-bg),color-mix(in srgb,var(--tile-bg) 85%,#171522))!important;box-shadow:0 5px 15px #100d192b!important}
-body.dark #app .lq-card{background:#352b45!important;color:#e3d8eb!important;border-color:#665279!important}
-body.dark #app .lq-mood{background:#412c40!important}body.dark #app .lq-energy{background:#3d352c!important}body.dark #app .lq-sleep{background:#293747!important}body.dark #app .lq-factors,body.dark #app .lq-function{background:#2c3c36!important}
-body.dark #app .lq-options button,body.dark #app .lq-body form button{background:#242132!important;color:#e3d8eb!important;border-color:#796687!important}
-body.dark #app .lq-options button.chosen{background:#705887!important;color:#fff!important}
-body.dark #app .lp-nav{background:#30283d!important}
-body.dark :is(.bottom,.bottom-nav,nav.bottom,[class*="bottom-nav"]):not(img):not(span):not(small){background:#292436!important;border-color:#594965!important;color:#e3d8eb!important;box-shadow:none!important}
-body.dark :is(.bottom,.bottom-nav,nav.bottom,[class*="bottom-nav"]) button{color:#e3d8eb!important;background:transparent!important}
-body.dark :is(.bottom,.bottom-nav,nav.bottom,[class*="bottom-nav"]) button.active{background:#493952!important;border-color:#80678e!important}
+
+html body{--ink:#e1d5eb;--muted:#b9a6cb;--card:#30253e;--line:#59456c;--purple:#a18bb9;--tile-ink:#e1d5eb;color:#e1d5eb!important;background:radial-gradient(ellipse at 15% 0%,#30243e,transparent 55%),radial-gradient(ellipse at 95% 85%,#292237,transparent 55%),#17131f!important;background-attachment:fixed!important;color-scheme:dark}
+html body #app :is(.card,.hero,.module,.lq-card,.lp-nav,.plant-card,.tank-card){background:linear-gradient(145deg,#30253e,#251e31)!important;color:#e1d5eb!important;border:1px solid #59456c!important;box-shadow:0 4px 12px #100c1829!important;border-radius:20px!important}
+html body #app .home-layout .module :is(strong,small,.tile-status,.tile-subtitle){color:#d4c3e2!important}
+html body #app .home-layout .module:before,html body #app .home-layout .module:after{display:none!important}
+html body #app :is(h1,h2,h3,h4){color:#e1d5eb!important}
+html body #app :is(input:not([type=checkbox]):not([type=radio]),textarea,select){background:#211a2c!important;color:#e1d5eb!important;border-color:#59456c!important;color-scheme:dark}
+html body #app :is(.primary,.mini,.back,.lq-options button,.lq-body form button){background:#393047!important;color:#e1d5eb!important;border-color:#765c80!important;box-shadow:none!important}
+html body #app :is(.primary,.lq-options button.chosen){background:#59456c!important;color:#f0e7f5!important}
+html body :is(.bottom,.bottom-nav,nav.bottom,[class*="bottom-nav"]):not(img):not(span):not(small){background:#211a2c!important;border-color:#59456c!important;color:#d4c3e2!important;box-shadow:none!important}
+html body :is(.bottom,.bottom-nav,nav.bottom,[class*="bottom-nav"]) button{background:transparent!important;color:#d4c3e2!important}
+html body :is(.bottom,.bottom-nav,nav.bottom,[class*="bottom-nav"]) button.active{background:#393047!important;border-color:#765c80!important}
+html body #app .home-journey>h2:before{content:'❀ ';color:#a18bb9}
+html body #app .module-image{border-color:#765c80!important;box-shadow:none!important}
 </style></head><body><div id="app"></div><div id="toast" role="status" aria-live="polite"></div>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="./core/pokemon-seed.js?v=1793"></script>

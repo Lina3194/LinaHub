@@ -149,7 +149,7 @@ function PlantsPage(){
   const attention=data.plants.filter(p=>plantStatus(p).className==="attention").length;
   return shell(`${head("Garden","Your enchanted plant family")}
     <div class="plant-search"><span>⌕</span><input id="plantSearch" placeholder="Search plants…"><span>${attention?`🔔 ${attention}`:"✓"}</span></div>
-    <div class="plant-tile-grid" id="plantList">${data.plants.map(PlantTile).join("")}</div>
+    <section class="card" style="margin-bottom:12px"><label for="gardenDeleteSelect">Remove a plant</label><select class="field" id="gardenDeleteSelect"><option value="">Choose a plant…</option>${data.plants.map(p=>`<option value="${esc(p.id)}">${esc(p.name)}</option>`).join("")}</select><button type="button" class="secondary danger" id="gardenDeleteButton">Delete selected plant</button></section><div class="plant-tile-grid" id="plantList">${data.plants.map(PlantTile).join("")}</div>
   `,"plants");
 }
 
@@ -261,6 +261,7 @@ function PlantProfilePage(){
 }
 function bindPlants(){
   bindPlantTileControls();
+  document.querySelector("#gardenDeleteButton")?.addEventListener("click",()=>{const id=document.querySelector("#gardenDeleteSelect").value;const plant=data.plants.find(x=>x.id===id);if(!plant){toast("Choose a plant first");return}if(!confirm("Delete "+plant.name+" and its care history and notes?"))return;data.plants=data.plants.filter(x=>x.id!==id);if(data.plantCalendarMonthById)delete data.plantCalendarMonthById[id];saveData();render();toast("Plant removed from garden")});
   document.querySelector("#plantSearch")?.addEventListener("input",e=>{const q=e.target.value.toLowerCase();document.querySelectorAll("[data-plant-name]").forEach(tile=>tile.hidden=!tile.dataset.plantName.includes(q))});
   document.querySelectorAll("[data-plant-tab]").forEach(b=>b.onclick=()=>{data.plantProfileTab=b.dataset.plantTab;saveData();render()});
   const p=data.plants.find(x=>x.id===routeId);if(!p)return;plantEnsureExtendedData(p);

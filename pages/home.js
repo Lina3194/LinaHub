@@ -1,7 +1,7 @@
 function ensureHomeLayout(){
   const defaults=[
-    "journal","pacing","plants",
-    "pets","house","shopping","medication","measurements",
+    "pacing","plants",
+    "pets","house","shopping","measurements",
     "period","pokemon","treasures"
   ];
   if(!Array.isArray(data.homeLayout)) data.homeLayout=[];

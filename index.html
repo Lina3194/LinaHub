@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="./styles/exact-fixes-1732.css?v=1793">
   <link rel="stylesheet" href="./styles/medication-1733.css?v=1793">
 <script>
-(function(){const BUILD="17.9.5-sanctuary4";window.LINAHUB_BUILD=BUILD;const KEY="linahub-clean-build";if(localStorage.getItem(KEY)!==BUILD){localStorage.setItem(KEY,BUILD);const cleanup=[];if("serviceWorker" in navigator)cleanup.push(navigator.serviceWorker.getRegistrations().then(rs=>Promise.all(rs.map(r=>r.unregister()))).catch(()=>{}));if("caches" in window)cleanup.push(caches.keys().then(keys=>Promise.all(keys.map(k=>caches.delete(k)))).catch(()=>{}));Promise.all(cleanup).finally(()=>{if(!sessionStorage.getItem("linahub-reloaded-"+BUILD)){sessionStorage.setItem("linahub-reloaded-"+BUILD,"1");const url=new URL(location.href);url.searchParams.set("build",BUILD);location.replace(url.toString());}});}})();
+(function(){const BUILD="17.9.5-wisteria5";window.LINAHUB_BUILD=BUILD;const KEY="linahub-clean-build";if(localStorage.getItem(KEY)!==BUILD){localStorage.setItem(KEY,BUILD);const cleanup=[];if("serviceWorker" in navigator)cleanup.push(navigator.serviceWorker.getRegistrations().then(rs=>Promise.all(rs.map(r=>r.unregister()))).catch(()=>{}));if("caches" in window)cleanup.push(caches.keys().then(keys=>Promise.all(keys.map(k=>caches.delete(k)))).catch(()=>{}));Promise.all(cleanup).finally(()=>{if(!sessionStorage.getItem("linahub-reloaded-"+BUILD)){sessionStorage.setItem("linahub-reloaded-"+BUILD,"1");const url=new URL(location.href);url.searchParams.set("build",BUILD);location.replace(url.toString());}});}})();
 </script>
 <style id="lina-sanctuary">.home-layout .module{border-radius:24px!important;border:1px solid #b39acf55!important;box-shadow:0 5px 18px #42305c15}.home-journey h2{letter-spacing:.02em}.home-journey h2:before{content:'✧ ';color:#b59a63}.module-pacing{background:linear-gradient(145deg,#eee2fa,#e4d4f5)!important;color:#412b60!important}.module-pacing:before{content:'✦';position:absolute;right:18px;top:10px;color:#a88a4e;pointer-events:none}.home-layout .module{transition:box-shadow .18s ease}.home-layout .module:hover{box-shadow:0 7px 20px #72529425}</style><style id="lina-sanctuary-desktop">
 @media(min-width:900px){
@@ -55,6 +55,23 @@ html body[data-route="home"] #app .home-layout .home-tile-wrap .module{backgroun
 html body[data-route="home"] #app .home-layout .module strong,html body[data-route="home"] #app .home-layout .module .tile-status,html body[data-route="home"] #app .home-layout .module small,html body[data-route="home"] #app .home-layout .module .home-tile-chevron{color:var(--tile-ink)!important}
 html body[data-route="home"] #app .home-layout .module:before{display:none!important}
 html body[data-route="home"] #app .home-layout .module:after{content:'✧'!important;background:none!important;box-shadow:none!important;color:var(--tile-edge)!important;width:auto!important;height:auto!important}
+</style><style id="lina-wisteria">
+html body,html body.dark{--ink:#483b59;--muted:#71627e;--card:#faf6ff;--line:#d7c9e6;--purple:#9276b4;color:#483b59!important;background:radial-gradient(ellipse at 12% 8%,#d9c7ed 0,transparent 42%),radial-gradient(ellipse at 90% 15%,#f7d9e4 0,transparent 45%),radial-gradient(ellipse at 85% 90%,#c7d9ec 0,transparent 50%),linear-gradient(135deg,#f7f2fb,#e8def4 55%,#f9eaf1)!important;background-attachment:fixed!important;min-height:100vh}
+html body:before,html body.dark:before{background:radial-gradient(circle at 15% 20%,#fff9 0 2px,transparent 3px),radial-gradient(circle at 80% 40%,#fff9 0 2px,transparent 3px)!important;background-size:97px 113px,143px 157px!important;pointer-events:none}
+html body #app .card,html body #app .hero,html body #app .plant-card,html body #app .tank-card{background:linear-gradient(145deg,#fffafdeb,#f0e7f8ed)!important;color:#483b59!important;border:1px solid #d5c3e5!important;box-shadow:0 8px 24px #765d9a16!important}
+html body #app h1,html body #app h2,html body #app h3{color:#514063!important}
+html body #app input:not([type=checkbox]):not([type=radio]),html body #app textarea,html body #app select{background:#fffafd!important;color:#483b59!important;border-color:#cbb9dd!important;color-scheme:light}
+html body #app .primary{background:linear-gradient(110deg,#9377b6,#b68ab5)!important;color:white!important;border:1px solid #a78ac3!important;box-shadow:0 4px 12px #9276b422!important}
+html body #app .mini,html body #app .back{background:#eee4f7!important;color:#59436e!important;border-color:#cdb9df!important}
+html body .bottom{background:#f8f1fbea!important;color:#514063!important;border-color:#d5c3e5!important;backdrop-filter:blur(16px)}
+html body .bottom button{color:#514063!important}html body .bottom button.active{background:#e3d4f1!important;border-color:#bda5d4!important}
+html body #app .lp-nav{background:#e9def4!important}
+html body #app .lq-card{border-color:#d1bfe4!important;box-shadow:0 4px 14px #765d9a12}
+html body #app .lq-card summary{font-size:1.05rem}
+html body #app .lq-mood{background:#f5e0ed!important}html body #app .lq-energy{background:#f5e7d7!important}html body #app .lq-symptoms{background:#e8ddf5!important}html body #app .lq-sleep{background:#dfe5f5!important}html body #app .lq-factors{background:#e2eadd!important}html body #app .lq-function{background:#e0eae9!important}
+html body #app .home-journey>h2:before{content:'❀  ';color:#a88abe}
+html body #app .home-layout .module{box-shadow:0 6px 20px #765d9a18!important}
+html body #app .home-layout .module-image{background:#fff8!important;border-color:#fff!important}
 </style></head><body><div id="app"></div><div id="toast" role="status" aria-live="polite"></div>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="./core/pokemon-seed.js?v=1793"></script>
@@ -83,7 +100,7 @@ html body[data-route="home"] #app .home-layout .module:after{content:'✧'!impor
 <script src="./pages/treasures.js?v=1793"></script>
 <script src="./pages/budget.js?v=1793"></script>
 <script src="./pages/history.js?v=1793"></script>
-<script src="./pages/pacing.js?v=3"></script>
+<script src="./pages/pacing.js?v=5"></script>
 <script src="./app.js?v=1794"></script>
 <script src="./ui-1714.js?v=1793"></script>
 </body></html>
